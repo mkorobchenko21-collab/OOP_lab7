@@ -13,11 +13,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "/home/maximus/code/KPI/sem2/OOP/lab7/lab7.csproj",
-      "projectName": "lab7",
-      "projectPath": "/home/maximus/code/KPI/sem2/OOP/lab7/lab7.csproj",
+      "projectUniqueName": "/home/maximus/code/KPI/sem2/OOP/lab7/DoublyLinkedListLib/DoublyLinkedListLib.csproj",
+      "projectName": "DoublyLinkedListLib",
+      "projectPath": "/home/maximus/code/KPI/sem2/OOP/lab7/DoublyLinkedListLib/DoublyLinkedListLib.csproj",
       "packagesPath": "/home/maximus/.nuget/packages/",
-      "outputPath": "/home/maximus/code/KPI/sem2/OOP/lab7/obj/",
+      "outputPath": "/home/maximus/code/KPI/sem2/OOP/lab7/DoublyLinkedListLib/obj/",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "/home/maximus/.nuget/NuGet/NuGet.Config"
