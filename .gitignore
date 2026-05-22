@@ -1,0 +1,14 @@
+# Build outputs
+[Bb]in/
+[Oo]bj/
+[Oo]ut/
+
+# IDE & Tooling
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Core dumps
+core.[0-9]*
+core
